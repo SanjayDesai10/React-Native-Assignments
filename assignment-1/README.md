@@ -52,3 +52,15 @@ Main file: `src/app/(tabs)/index.tsx` (moved from `src/app/index.tsx` in Assignm
 | Category screen opened from Home | Unknown id `/category/999` |
 |---|---|
 | ![Category screen opened from Home](docs/screenshots/stage-3-category-screen.png) | ![Unknown id /category/999](docs/screenshots/stage-3-category-not-found.png) |
+
+### Assignment 4: Products
+
+- Typed product data in `src/data/products.ts`: 15 products, 2 or 3 in each category
+- `product.categoryId` links each product to a `category.id`
+- Reusable `ProductCard` with typed props and an `onAdd` callback
+- The category screen uses `filter` to show only its own products
+- ADD shows an alert with the product name (there is no cart)
+
+| Stationery shows only its products | Late-Night Snacks shows only its products |
+|---|---|
+| ![Stationery shows only its products](docs/screenshots/stage-4-product-list.png) | ![Late-Night Snacks shows only its products](docs/screenshots/stage-4-other-category.png) |
