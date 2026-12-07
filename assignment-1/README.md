@@ -23,7 +23,7 @@ Screenshots are from the Expo web preview at 390px wide, saved in `docs/screensh
 - `SafeAreaView` for notches and status bars
 - All styles in `StyleSheet.create`
 
-Main file: `src/app/index.tsx`
+Main file: `src/app/(tabs)/index.tsx` (moved from `src/app/index.tsx` in Assignment 3)
 
 | Home | Small phone (320px), text typed in search |
 |---|---|
@@ -35,8 +35,20 @@ Main file: `src/app/index.tsx`
 - Typed category data in `src/data/categories.ts`
 - Reusable `CategoryCard` with typed props and an `onPress` callback
 - Two-column grid built with `categories.map` and `flexWrap`
-- Tapping a category shows an alert with its name
+- Tapping a category shows an alert with its name (replaced by navigation in Assignment 3)
 
 | Category grid from `categories.map` | Clear button and "Searching for" preview |
 |---|---|
 | ![Category grid from categories.map](docs/screenshots/stage-2-category-grid.png) | ![Clear button and Searching for preview](docs/screenshots/stage-2-search-preview.png) |
+
+### Assignment 3: Category navigation
+
+- Root `Stack` in `src/app/_layout.tsx`, with the Home and Explore tabs in `src/app/(tabs)`
+- One dynamic screen, `src/app/category/[id].tsx`, for every category
+- Home opens it with `router.push` and passes the category id
+- The screen finds the category by id and sets the header title
+- An unknown id such as `/category/999` shows "Category not found"
+
+| Category screen opened from Home | Unknown id `/category/999` |
+|---|---|
+| ![Category screen opened from Home](docs/screenshots/stage-3-category-screen.png) | ![Unknown id /category/999](docs/screenshots/stage-3-category-not-found.png) |
